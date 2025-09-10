@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+  color: white;
+  text-align: center;
+  padding: 50px;
+  margin: 0;
+}
+
+.container {
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 15px;
+  display: inline-block;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #ff9800;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e68900;
+}
+
+.weather {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+img {
+  margin-top: 10px;
+}
